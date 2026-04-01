@@ -1,3 +1,6 @@
+# Student Grade Calculator
+
+This is a Python project that calculates student grades, averages, and statistics.
 ---
 
 STUDENT GRADE CALCULATOR
