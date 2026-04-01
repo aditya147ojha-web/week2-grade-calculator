@@ -1,0 +1,7 @@
+Student Results
+
+John Smith - Avg: 88.3, Grade: B
+Sarah Johnson - Avg: 81.3, Grade: B
+Aman Kumar - Avg: 90.0, Grade: A
+Priya Sharma - Avg: 65.0, Grade: D
+Rahul Verma - Avg: 54.3, Grade: F
